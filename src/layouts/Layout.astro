@@ -78,7 +78,7 @@ const oldest = versions[versions.length - 1]!.id;
           "@type": "Organization",
           name: "TryPHP",
           url: site.url,
-          logo: "https://tryphp.dev/cover.png",
+          logo: new URL("/cover.png", site.url).href,
           sameAs: ["https://github.com/mhdcodes"],
         },
         softwareVersion: `PHP ${oldest} - ${newest}`,

@@ -13,7 +13,7 @@ Effortlessly set up PHP on Linux with a simple `curl` command 🚀.
 Install the latest version of PHP with this simple command:
 
 ```sh
-curl -fsSL https://tryphp.dev/install.sh | bash
+curl -fsSL https://tryphp.pages.dev/install.sh | bash
 ```
 
 ## ✨ Features
@@ -37,7 +37,7 @@ curl -fsSL https://tryphp.dev/install.sh | bash
 The following command will automatically download and install the latest stable version of PHP:
 
 ```sh
-curl -fsSL https://tryphp.dev/install.sh | bash
+curl -fsSL https://tryphp.pages.dev/install.sh | bash
 ```
 
 ### Installing a specific version of PHP
@@ -47,37 +47,37 @@ If you need a specific PHP version, use one of the commands below. This is helpf
 #### PHP7.4
 
 ```sh
-curl -fsSL https://tryphp.dev/7.4/install.sh | bash
+curl -fsSL https://tryphp.pages.dev/7.4/install.sh | bash
 ```
 
 #### PHP8.1
 
 ```sh
-curl -fsSL https://tryphp.dev/8.1/install.sh | bash
+curl -fsSL https://tryphp.pages.dev/8.1/install.sh | bash
 ```
 
 #### PHP8.2
 
 ```sh
-curl -fsSL https://tryphp.dev/8.2/install.sh | bash
+curl -fsSL https://tryphp.pages.dev/8.2/install.sh | bash
 ```
 
 #### PHP8.3
 
 ```sh
-curl -fsSL https://tryphp.dev/8.3/install.sh | bash
+curl -fsSL https://tryphp.pages.dev/8.3/install.sh | bash
 ```
 
 #### PHP8.4
 
 ```sh
-curl -fsSL https://tryphp.dev/8.4/install.sh | bash
+curl -fsSL https://tryphp.pages.dev/8.4/install.sh | bash
 ```
 
 #### PHP8.5
 
 ```sh
-curl -fsSL https://tryphp.dev/8.5/install.sh | bash
+curl -fsSL https://tryphp.pages.dev/8.5/install.sh | bash
 ```
 
 ### Installing PHP with specific Framework
@@ -87,18 +87,18 @@ You can install PHP with tailored presets for different frameworks or applicatio
 #### Laravel
 
 ```sh
-curl -fsSL https://tryphp.dev/presets/laravel | bash
+curl -fsSL https://tryphp.pages.dev/presets/laravel | bash
 ```
 
 #### FrankenPHP
 
 ```sh
-curl -fsSL https://tryphp.dev/presets/frankenphp | bash
+curl -fsSL https://tryphp.pages.dev/presets/frankenphp | bash
 ```
 
 ## 📚 Documentation
 
-For detailed information about features, configuration, and troubleshooting, visit our [comprehensive documentation](https://tryphp.dev).
+For detailed information about features, configuration, and troubleshooting, visit our [comprehensive documentation](https://tryphp.pages.dev).
 
 ## 🤝 Contributing
 
@@ -113,7 +113,7 @@ Check our [Contributing Guidelines](CONTRIBUTING.md) for more information.
 
 ## 🔐 Security
 
-TryPHP takes security seriously. If you discover any security-related issues, please email <security@tryphp.dev> instead of using the issue tracker.
+TryPHP takes security seriously. If you discover any security-related issues, please [report them privately on GitHub](https://github.com/mhdcodes/tryphp/security/advisories/new) instead of using the issue tracker.
 
 ## 📝 License
 

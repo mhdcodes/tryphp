@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tryphp.dev/sitemap-index.xml
+Sitemap: https://tryphp.pages.dev/sitemap-index.xml

@@ -8,9 +8,9 @@ import sitemap from "@astrojs/sitemap";
 // https://astro.build/config
 export default defineConfig({
   output: "static",
-  site: "https://tryphp.dev",
+  site: "https://tryphp.pages.dev",
   integrations: [sitemap()],
-  // Downloaded at build time and served from tryphp.dev.
+  // Downloaded at build time and served from tryphp.pages.dev.
   fonts: [
     {
       provider: fontProviders.google(),
