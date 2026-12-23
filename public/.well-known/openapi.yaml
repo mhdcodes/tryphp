@@ -4,7 +4,7 @@ info:
   description: TryPHP is a tool that helps users easily install PHP on Linux systems with simple curl commands.
   version: "1.0"
 servers:
-  - url: https://tryphp.dev
+  - url: https://tryphp.pages.dev
 paths:
   /info:
     get:
@@ -40,7 +40,7 @@ paths:
                         command:
                           type: string
                           description: Installation command
-                          example: curl -fsSL https://tryphp.dev/8.2/install.sh | bash
+                          example: curl -fsSL https://tryphp.pages.dev/8.2/install.sh | bash
                   presets:
                     type: array
                     description: Available presets
@@ -54,6 +54,6 @@ paths:
                         command:
                           type: string
                           description: Installation command
-                          example: curl -fsSL https://tryphp.dev/presets/laravel | bash
+                          example: curl -fsSL https://tryphp.pages.dev/presets/laravel | bash
 components:
   schemas: {}

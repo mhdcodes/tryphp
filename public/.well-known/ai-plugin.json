@@ -9,23 +9,22 @@
   },
   "api": {
     "type": "openapi",
-    "url": "https://tryphp.dev/.well-known/openapi.yaml"
+    "url": "https://tryphp.pages.dev/.well-known/openapi.yaml"
   },
-  "logo_url": "https://tryphp.dev/cover.png",
-  "contact_email": "security@tryphp.dev",
-  "legal_info_url": "https://tryphp.dev/legal",
+  "logo_url": "https://tryphp.pages.dev/cover.png",
+  "legal_info_url": "https://tryphp.pages.dev/legal",
   "examples": [
     {
       "input": "How do I install PHP on Linux?",
-      "output": "You can easily install the latest version of PHP on Linux with this simple command:\n```sh curl -fsSL https://tryphp.dev/install.sh | bash```\nThis will automatically download and install the latest stable version of PHP along with Composer and common extensions."
+      "output": "You can easily install the latest version of PHP on Linux with this simple command:\n```sh curl -fsSL https://tryphp.pages.dev/install.sh | bash```\nThis will automatically download and install the latest stable version of PHP along with Composer and common extensions."
     },
     {
       "input": "How can I install PHP 8.2 specifically?",
-      "output": "To install PHP 8.2 specifically, you can use this command:\n```sh curl -fsSL https://tryphp.dev/8.2/install.sh | bash```\nThis will install PHP 8.2 along with Composer and common extensions."
+      "output": "To install PHP 8.2 specifically, you can use this command:\n```sh curl -fsSL https://tryphp.pages.dev/8.2/install.sh | bash```\nThis will install PHP 8.2 along with Composer and common extensions."
     },
     {
       "input": "How do I set up PHP for Laravel?",
-      "output": "To install PHP with all the extensions required for Laravel, you can use the Laravel preset:\n```sh curl -fsSL https://tryphp.dev/presets/laravel | bash```\nThis will install PHP with all the extensions needed to run a Laravel application."
+      "output": "To install PHP with all the extensions required for Laravel, you can use the Laravel preset:\n```sh curl -fsSL https://tryphp.pages.dev/presets/laravel | bash```\nThis will install PHP with all the extensions needed to run a Laravel application."
     }
   ]
 }
